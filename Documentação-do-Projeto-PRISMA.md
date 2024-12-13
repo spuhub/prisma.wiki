@@ -46,7 +46,7 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 
 ## controllers
 
-- **operation_controller.py**: Gerencia operações do sistema (carregar camadas, aplicar filtros, iniciar análises).
+- **operation_controller.py**: Gerencia operações do sistema, basicamente é responsável por montar a variável json contendo todas camadas e informações da comparação que será realizada.
 - **screen_controller.py**: Controla a interação entre as janelas, lógica da interface gráfica e comunicação entre front-end e back-end.
 
 ---
