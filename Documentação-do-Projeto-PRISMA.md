@@ -90,7 +90,7 @@ Contém .ui files (Qt Designer) e classes Python para janelas específicas da ap
 ## settings
 
 - **__init__.py**: Pacote Python.
-- **config_Json/**: Manipulação de arquivos de configuração em JSON.
+- **config_Json/**: Armazena um JSON contendo informações de todas camadas cadastradas, bem como estilos de camadas, basemap utilizado, etc.
   - **__init__.py**
 - **config_layers.py**: Configurações de camadas do QGIS (ordem, simbologia, visibilidade).
 - **config_layers.ui**: Interface gráfica para configuração de camadas.
@@ -109,13 +109,13 @@ Contém .ui files (Qt Designer) e classes Python para janelas específicas da ap
 
 ## shapefiles
 
-Armazena dados geoespaciais em formato Shapefile (arquivos .shp, .dbf, .shx, etc.).
+Armazena dados geoespaciais em formato Shapefile.
 
 ---
 
 ## styles
 
-Estilos de camadas e simbologia (arquivos .qml, .sld ou similares).
+Armazena alguns arquivos .qml e .sld para estilização das camadas do Prisma.
 
 ---
 
@@ -123,10 +123,10 @@ Estilos de camadas e simbologia (arquivos .qml, .sld ou similares).
 
 - **__init__.py**: Pacote Python.
 - **data_processing.py**: Funções de processamento de dados, conversão e limpeza.
-- **default_styles.py**: Estilos padrão para camadas, facilitando a padronização visual.
+- **default_styles.py**: Estilos padrão para camadas, facilitando a padronização visual (Rodado a primeira vez que o Prisma é executado).
 - **lyr_utils.py**: Funções auxiliares para manipulação de layers (obter lista, atualizar simbologia).
 - **pre_config_json.py**: Carrega pré-configurações a partir de JSON antes da interface.
-- **utils.py**: Funções genéricas de utilidade (logging, parsing, formatação).
+- **utils.py**: Possui algumas funções genéricas que são utilizadas durante o fluxo do código.
 - **wfs_2_qgs_layer.py**: Converte camadas WFS para camadas QGIS, possibilitando uso offline.
 
 ---
