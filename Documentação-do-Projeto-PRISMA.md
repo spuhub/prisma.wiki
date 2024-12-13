@@ -129,3 +129,7 @@ Armazena alguns arquivos .qml e .sld para estilização das camadas do Prisma.
 - **wfs_2_qgs_layer.py**: Converte camadas WFS para camadas QGIS, possibilitando uso offline.
 
 ---
+
+## Fluxo do código
+
+![Fluxograma código](https://github.com/spuhub/prisma/blob/master/docs/fluxo/fluxo_prisma.png)
