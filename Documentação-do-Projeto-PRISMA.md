@@ -54,7 +54,7 @@ O projeto segue uma estrutura modular, separando a lógica em diretórios espec�
 ## databases
 
 - **db_connection.py**: Estabelece conexões com o banco de dados, executa queries e gerencia autenticação.
-- **handle_selections.py**: Manipula seleções no banco de dados, filtrando e ordenando registros conforme critérios.
+- **handle_selections.py**: Manipula as camadas que foram selecionadas para comparação (Ex: Leitura de camada Shapefile, WFS, Banco de dados).
 
 ---
 
