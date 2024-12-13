@@ -16,7 +16,6 @@ Abaixo, apresentamos a estrutura do projeto, organizada por diretórios e arquiv
 - [shapefiles](#shapefiles)
 - [styles](#styles)
 - [utils](#utils)
-- [Arquivos Raiz do Projeto](#arquivos-raiz-do-projeto)
 
 ---
 
